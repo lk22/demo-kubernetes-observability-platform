@@ -15,7 +15,7 @@ Grafana provides dashboards and operational visibility
 
 #### Alerting
 
-alertmanager handles alert routing and notifications.
+alertmanager handles alert routing and notifications.wa
 
 #### Logging
 

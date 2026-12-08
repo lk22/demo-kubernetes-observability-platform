@@ -12,12 +12,28 @@ spec:
   destinations:
     - namespace: gitops-demo
       server: https://kubernetes.default.svc
+    - namespace: demo-app
+      server: https://kubernetes.default.svc
+    - namespace: monitoring
+      server: https://kubernetes.default.svc
+    - namespace: logging
+      server: https://kubernetes.default.svc
 
   namespaceResourceWhitelist:
     - group: apps
       kind: Deployment
     - group: ""
       kind: Service
+    - group: ""
+      kind: ConfigMap
+    - group: ""
+      kind: Secret
+    - group: ""
+      kind: ServiceAccount
+    - group: ""
+      kind: PersistentVolumeClaim
+    - group: monitoring.coreos.com
+      kind: PrometheusRule
 
   clusterResourceWhitelist:
     - group: ""

@@ -1511,7 +1511,7 @@ kubectl delete pod latency-test -n demo-app --ignore-not-found
 kubectl delete pod crash-test -n demo-app --ignore-not-found
 kubectl delete pod readiness-test -n demo-app --ignore-not-found
 kubectl delete pod cpu-test -n demo-app --ignore-not-found
-kubectl delete pod memory-test -n demo-app --ignore-not-found
+kubectl delete pod memory-test -n demo-app --ignore-not-foundPopup Pirates
 ```
 
 Only temporary test pods created during this phase should be removed.
